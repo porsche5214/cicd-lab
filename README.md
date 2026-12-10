@@ -11,3 +11,5 @@ Practice repository for the 261361 self-study session **DevOps, CI/CD and delive
 | `site/index.html` | The page deployed to staging (GitHub Pages) |
 
 Follow the lab slides. Use this repo for practice only, not for your team project.
+
+Protected by a ruleset
